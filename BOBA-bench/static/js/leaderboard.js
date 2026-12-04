@@ -153,7 +153,7 @@
       interaction: { mode: 'nearest', intersect: true },
       layout: { padding: { right: 24, top: 6 } },
       onClick: function(e, els) {
-        if (els.length) { var d = chart.data.datasets[els[0].datasetIndex].data[els[0].index]; if (d && d._p) window.location = '/BOBA-bench/model/' + d._p.slug + '/'; }
+        if (els.length) { var d = chart.data.datasets[els[0].datasetIndex].data[els[0].index]; if (d && d._p && d._p.slug) window.location = '/BOBA-bench/model/' + d._p.slug + '/'; }
       },
       onHover: function(e, els) {
         var idx = null;
